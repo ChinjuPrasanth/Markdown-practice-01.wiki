@@ -24,5 +24,12 @@ How to upload images
 
 ![Peacock Feather](https://github.com/ChinjuPrasanth/Markdown-practice-01/blob/main/download.jpg)
 
-![Scenery](https://pixabay.com/photos/road-forest-fall-autumn-season-1072823/)
 ![Scenery](https://cdn.pixabay.com/photo/2015/12/01/20/28/road-1072823_960_720.jpg)
+
+## Creating Tables
+
+S.No.|Name|BG|Gender|Grade
+---|---|---|---|---|
+1.|ABC|O+|F|B+
+---|---|---|---|
+2.|CDE|A+|M|A+
