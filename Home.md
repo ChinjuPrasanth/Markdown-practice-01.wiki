@@ -20,4 +20,7 @@ Unordered Lists
 * Authors
 * Bibilography
 
+How to upload images
+
+
 
