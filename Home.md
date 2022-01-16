@@ -2,9 +2,9 @@
 
 [Learning Markdown](#Learning-Markdown)
 
-[Ordered Lists](#Learning-Ordered-Lists)
+[Ordered List](#Ordered-List)
 
-[Unordered Lists](#Learning-unordered-Lists)
+[Unordered Lists](#Unordered-Lists)
 
 [How to upload images](#Learning-how-to-upload-images)
 
