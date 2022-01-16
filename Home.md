@@ -31,5 +31,5 @@ How to upload images
 S.No.|Name|BG|Gender|Grade
 ---|---|---|---|---|
 1.|ABC|O+|F|B+
----|---|---|---|
 2.|CDE|A+|M|A+
+3.|   |   |   |   |
